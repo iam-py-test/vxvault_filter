@@ -775,3 +775,4 @@
 ||github.com/muhammadzidane632/Hopeless/raw/refs/heads/main/hopeless_v4.exe^$all
 ||95.155.151.113/d/xd.arm^$all
 ||2.27.61.69/ogg.exe^$all
+||2.27.61.69/liper.exe^$all
