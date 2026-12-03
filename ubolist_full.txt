@@ -776,3 +776,7 @@
 ||95.155.151.113/d/xd.arm^$all
 ||2.27.61.69/ogg.exe^$all
 ||2.27.61.69/liper.exe^$all
+||ffs-downloads.pages.dev/cartastrap2.exe^$all
+||212.68.34.150/HealthService.exe^$all
+||212.68.34.150/SecurityHealthMonitor.exe^$all
+||212.68.34.150/zorno.exe^$all
